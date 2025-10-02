@@ -182,9 +182,6 @@
                         </connections>
                     </tableView>
                     <navigationItem key="navigationItem" id="7Te-4i-v2N"/>
-                    <connections>
-                        <outlet property="tableView1" destination="I6Y-V4-UM0" id="S2R-g3-fd9"/>
-                    </connections>
                 </tableViewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="phq-K7-NsK" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
